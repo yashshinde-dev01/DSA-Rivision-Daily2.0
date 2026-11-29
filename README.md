@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0239-sliding-window-maximum) |
+| [0300-longest-increasing-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0347-top-k-frequent-elements) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0494-target-sum) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0162-find-peak-element) |
+| [0300-longest-increasing-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0713-subarray-product-less-than-k) |
 | [0778-swim-in-rising-water](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0778-swim-in-rising-water) |
@@ -788,4 +791,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0518-coin-change-ii) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
