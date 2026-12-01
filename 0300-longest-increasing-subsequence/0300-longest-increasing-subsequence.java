@@ -1,23 +1,54 @@
 class Solution {
     public int lengthOfLIS(int[] nums) {
         int size=nums.length;
-        int[][]dp=new int[size+1][size+1];
-        for(int j=0;j<=size;j++){
-            dp[size][j]=0;
-        }
-        for(int idx=size-1;idx>=0;idx--){
-            for(int prev=idx-1;prev>=-1;prev--){
-                 int take=0;
-            if(prev==-1|| nums[prev]<nums[idx]){
-            take=1+dp[idx+1][idx+1];
-        }
-        int not_take=dp[idx+1][prev+1];
-        
-        dp[idx][prev+1]=Math.max(take,not_take);
+        ArrayList<Integer>lst=new ArrayList<>();
+        lst.add(nums[0]);
+        for(int i=1;i<size;i++){
+            if(nums[i]>lst.get(lst.size()-1)){
+                lst.add(nums[i]);
+            }else{
+                int idx=BinarySearch(lst,0,lst.size()-1,nums[i]);
+                lst.set(idx,nums[i]);
             }
-        }  
-        return dp[0][0] ;   
+        }
+        return lst.size();
+        
     }
+    public int BinarySearch(ArrayList<Integer>lst,int start,int end,int target){
+      
+            while(end>start){
+                int mid=start+(end-start)/2;
+                if(lst.get(mid)==target){
+                    return mid;
+                }
+                if(lst.get(mid)>=target){
+                    end=mid;
+                }else{
+                    start=mid+1;
+                }
+            }
+            return end;
+        }
+}
+
+
+
+ // int[][]dp=new int[size+1][size+1];
+    //     for(int j=0;j<=size;j++){
+    //         dp[size][j]=0;
+    //     }
+    //     for(int idx=size-1;idx>=0;idx--){
+    //         for(int prev=idx-1;prev>=-1;prev--){
+    //              int take=0;
+    //         if(prev==-1|| nums[prev]<nums[idx]){
+    //         take=1+dp[idx+1][idx+1];
+    //     }
+    //     int not_take=dp[idx+1][prev+1];
+        
+    //     dp[idx][prev+1]=Math.max(take,not_take);
+    //         }
+    //     }  
+    //     return dp[0][0] ;   
     // public int solve(int[]arr,int idx,int prev,int[][]dp){
     //     int n=arr.length;
     //     int temp=prev+1;
@@ -35,4 +66,3 @@ class Solution {
         
         // return dp[idx][temp]=Math.max(take,not_take);
     // }
-}
