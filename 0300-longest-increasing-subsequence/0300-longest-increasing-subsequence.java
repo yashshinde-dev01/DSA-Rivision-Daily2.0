@@ -1,36 +1,55 @@
 class Solution {
     public int lengthOfLIS(int[] nums) {
-        int size=nums.length;
-        ArrayList<Integer>lst=new ArrayList<>();
-        lst.add(nums[0]);
-        for(int i=1;i<size;i++){
-            if(nums[i]>lst.get(lst.size()-1)){
-                lst.add(nums[i]);
-            }else{
-                int idx=BinarySearch(lst,0,lst.size()-1,nums[i]);
-                lst.set(idx,nums[i]);
+      int n=nums.length;
+      int[]dp=new int[n];
+      for(int i=0;i<n;i++){
+        dp[i]=1;
+      }
+     
+      for(int i=0;i<n;i++){
+        for(int j=0;j<i;j++){
+            if(nums[j]<nums[i]){
+                dp[i]=Math.max(1+dp[j],dp[i]);
             }
         }
-        return lst.size();
+      } 
+      int maxi=dp[0];
+      for(int num:dp){
+        maxi=Math.max(maxi,num);
+      }
+      return maxi;
         
     }
-    public int BinarySearch(ArrayList<Integer>lst,int start,int end,int target){
-      
-            while(end>start){
-                int mid=start+(end-start)/2;
-                if(lst.get(mid)==target){
-                    return mid;
-                }
-                if(lst.get(mid)>=target){
-                    end=mid;
-                }else{
-                    start=mid+1;
-                }
-            }
-            return end;
-        }
 }
+//     public int BinarySearch(ArrayList<Integer>lst,int start,int end,int target){
+      
+//             while(end>start){
+//                 int mid=start+(end-start)/2;
+//                 if(lst.get(mid)==target){
+//                     return mid;
+//                 }
+//                 if(lst.get(mid)>=target){
+//                     end=mid;
+//                 }else{
+//                     start=mid+1;
+//                 }
+//             }
+//             return end;
+//         }
+// }
 
+//  int size=nums.length;
+//         ArrayList<Integer>lst=new ArrayList<>();
+//         lst.add(nums[0]);
+//         for(int i=1;i<size;i++){
+//             if(nums[i]>lst.get(lst.size()-1)){
+//                 lst.add(nums[i]);
+//             }else{
+//                 int idx=BinarySearch(lst,0,lst.size()-1,nums[i]);
+//                 lst.set(idx,nums[i]);
+//             }
+//         }
+//         return lst.size();
 
 
  // int[][]dp=new int[size+1][size+1];
