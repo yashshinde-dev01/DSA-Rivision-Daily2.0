@@ -8,47 +8,32 @@ class Solution {
 
         int[] dp = new int[n];
         int[] prev = new int[n];
+        for(int i=0;i<n;i++){
+            prev[i]=-1;
+        }
+        int last_idx=0;
+        int maxlen=1;
 
         Arrays.fill(dp, 1);
 
-        // Initially, every element is its own parent
-        for(int i = 0; i < n; i++) {
-            prev[i] = i;
-        }
-
-        int maxLen = 1;
-        int lastIndex = 0;
-
-        // DP
-        for(int i = 0; i < n; i++) {
-
-            for(int j = 0; j < i; j++) {
-
-                if(nums[i] % nums[j] == 0 &&
-                   dp[j] + 1 > dp[i]) {
-
-                    dp[i] = dp[j] + 1;
-                    prev[i] = j;
+        for(int i=1;i<n;i++){
+            for(int j=0;j<i;j++){
+                if(nums[i]%nums[j]==0 && dp[i]<1+dp[j]){
+                    prev[i]=j;
+                    dp[i]=1+dp[j];
+                }
+                if(dp[i]>maxlen){
+                    maxlen=dp[i];
+                    last_idx=i;
                 }
             }
-
-            if(dp[i] > maxLen) {
-                maxLen = dp[i];
-                lastIndex = i;
-            }
         }
-
-        // Reconstruct the subset
-        List<Integer> ans = new ArrayList<>();
-
-        while(prev[lastIndex] != lastIndex) {
-
-            ans.add(nums[lastIndex]);
-            lastIndex = prev[lastIndex];
+        ArrayList<Integer>ans=new ArrayList<>();
+        while(last_idx!=-1){
+            ans.add(nums[last_idx]);
+            last_idx=prev[last_idx];
         }
-
-        ans.add(nums[lastIndex]);
-
         return ans;
+        
     }
 }
