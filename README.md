@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0983-minimum-cost-for-tickets) |
 | [1048-longest-string-chain](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1463-cherry-pickup-ii) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -545,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1048-longest-string-chain) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1061-lexicographically-smallest-equivalent-string) |
+| [1143-longest-common-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1143-longest-common-subsequence) |
 | [1544-make-the-string-great](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1544-make-the-string-great) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -822,4 +824,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
