@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0542-01-matrix) |
+| [0583-delete-operation-for-two-strings](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0583-delete-operation-for-two-strings) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0741-cherry-pickup](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0741-cherry-pickup) |
@@ -541,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0451-sort-characters-by-frequency) |
 | [0516-longest-palindromic-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0516-longest-palindromic-subsequence) |
 | [0572-subtree-of-another-tree](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0572-subtree-of-another-tree) |
+| [0583-delete-operation-for-two-strings](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0692-top-k-frequent-words) |
 | [0856-score-of-parentheses](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0856-score-of-parentheses) |
@@ -831,5 +833,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
