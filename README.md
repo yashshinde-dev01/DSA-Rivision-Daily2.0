@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0120-triangle) |
@@ -534,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0032-longest-valid-parentheses) |
+| [0072-edit-distance](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0115-distinct-subsequences) |
