@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1381-design-a-stack-with-increment-operation](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1463-cherry-pickup-ii](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1463-cherry-pickup-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1512-number-of-good-pairs) |
 | [1584-min-cost-to-connect-all-points](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1631-path-with-minimum-effort) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1048-longest-string-chain) |
+| [1512-number-of-good-pairs](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1512-number-of-good-pairs) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Queue
 |  |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1512-number-of-good-pairs](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2469-convert-the-temperature) |
@@ -611,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0692-top-k-frequent-words) |
+| [1512-number-of-good-pairs](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
