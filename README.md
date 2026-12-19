@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0268-missing-number) |
 | [0368-largest-divisible-subset](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0368-largest-divisible-subset) |
+| [0412-fizz-buzz](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2413-smallest-even-multiple) |
@@ -552,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0224-basic-calculator) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0394-decode-string) |
+| [0412-fizz-buzz](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0451-sort-characters-by-frequency) |
 | [0516-longest-palindromic-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0516-longest-palindromic-subsequence) |
 | [0572-subtree-of-another-tree](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0572-subtree-of-another-tree) |
@@ -654,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0735-asteroid-collision) |
 | [2073-time-needed-to-buy-tickets](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2073-time-needed-to-buy-tickets) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2696-minimum-string-length-after-removing-substrings) |
