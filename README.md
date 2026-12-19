@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2469-convert-the-temperature) |
 ## Two Pointers
 |  |
@@ -849,4 +850,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1143-longest-common-subsequence) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
