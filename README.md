@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0368-largest-divisible-subset) |
 | [0412-fizz-buzz](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/0509-fibonacci-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2235-add-two-integers](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/yashshinde-dev01/DSA-Rivision-Daily2.0/tree/master/2469-convert-the-temperature) |
