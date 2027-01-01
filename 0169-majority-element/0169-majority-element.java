@@ -2,15 +2,18 @@ class Solution {
     public int majorityElement(int[] nums) {
        int N=nums.length;
        int limit=N/2;
-       HashMap<Integer,Integer>map=new HashMap<>();
-       for(int num:nums){
-        map.put(num,map.getOrDefault(num,0)+1);
-       }
-       for(Integer key:map.keySet()){
-        if(map.get(key)>limit){
-            return key;
+       int candi=0;
+       int cnt=0;
+       for(int i=0;i<N;i++){
+        if(cnt==0){
+            candi=nums[i];
+        }
+        if(nums[i]==candi){
+            cnt++;
+        }else{
+            cnt--;
         }
        }
-       return -1;
+       return candi;
     }
 }
